@@ -42,58 +42,9 @@ symfony server:start --port=8001
 
 ---
 
-## 🔐 Identifiants de Connexion
+## Comptes de démonstration
 
-### 👑 Administrateur
-- **Email** : `admin@police-routiere.gn`
-- **Mot de passe** : `Admin@123456`
-- **Rôles** : `ROLE_ADMIN`, `ROLE_USER`
-- **Accès** : `/dashboard/admin`
-
-### 🏢 Direction Générale
-- **Email** : `direction-generale@police-routiere.gn`
-- **Mot de passe** : `DG@123456`
-- **Rôles** : `ROLE_DIRECTION_GENERALE`, `ROLE_USER`
-- **Accès** : `/dashboard/direction-generale`
-
-### 📍 Directions Régionales
-- **Email** : `direction-{region}@police-routiere.gn`
-  - `direction-cky@police-routiere.gn` (Conakry)
-  - `direction-knd@police-routiere.gn` (Kindia)
-  - `direction-lab@police-routiere.gn` (Labé)
-  - `direction-frn@police-routiere.gn` (Faranah)
-  - `direction-mzk@police-routiere.gn` (Mamou)
-- **Mot de passe** : `DR@123456`
-- **Rôles** : `ROLE_DIRECTION_REGIONALE`, `ROLE_USER`
-- **Accès** : `/dashboard/direction-regionale`
-
-### 🛡️ Chefs de Brigade
-- **Email** : `chef-{brigade}@police-routiere.gn`
-  - `chef-cky-br1@police-routiere.gn` (Conakry Centre)
-  - `chef-cky-br2@police-routiere.gn` (Conakry Nord)
-  - `chef-cky-br3@police-routiere.gn` (Conakry Sud)
-  - `chef-knd-br1@police-routiere.gn` (Kindia Centre)
-  - `chef-lab-br1@police-routiere.gn` (Labé Centre)
-  - `chef-frn-br1@police-routiere.gn` (Faranah Centre)
-  - `chef-mzk-br1@police-routiere.gn` (Mamou Centre)
-  - `chef-bok-br1@police-routiere.gn` (Boké Centre)
-  - `chef-nzk-br1@police-routiere.gn` (N'Zérékoré Centre)
-  - `chef-kan-br1@police-routiere.gn` (Kankan Centre)
-- **Mot de passe** : `Chef@123456`
-- **Rôles** : `ROLE_CHEF_BRIGADE`, `ROLE_USER`
-- **Accès** : `/dashboard/chef-brigade`
-
-### 👮 Agents Routiers
-- **Email** : `agent-{brigade}-{numero}@police-routiere.gn`
-  - `agent-cky-br1-1@police-routiere.gn` (Agent 1, Brigade Conakry Centre)
-  - `agent-cky-br1-2@police-routiere.gn` (Agent 2, Brigade Conakry Centre)
-  - `agent-cky-br1-3@police-routiere.gn` (Agent 3, Brigade Conakry Centre)
-  - ... (30 agents au total, 3 par brigade)
-- **Mot de passe** : `Agent@123456`
-- **Rôles** : `ROLE_AGENT`, `ROLE_USER`
-- **Accès** : `/dashboard/agent`
-
----
+Les comptes de test sont réservés au développement local. Configurez-les dans votre environnement; ne réutilisez jamais de comptes de démonstration en production.
 
 ## 🎯 Rôles et Permissions
 
